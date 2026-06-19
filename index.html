@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Billout Bar & Cocktail Lounge</title>
+
+    <!-- Google Fonts: Inter (main font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+    <!-- 🖋️ Calligraphy Font: Dancing Script -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- ====== SEPARATED CSS ====== -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ============================================================
+    SECTION 1: NAVBAR — Glassmorphic, Sticky — Split Neon Brand Name
+    ============================================================ -->
+    <header class="header" id="header" role="banner">
+        <div class="container">
+            <div class="header__brand" aria-label="Billout Bar & Cocktail Lounge">
+                <img src="billoutlogo.png" alt="Billout Bar & Cocktail Lounge Logo" class="brand-logo-full" />
+                <span class="brand-name">
+                    <span class="brand-red">Billout Bar</span>
+                    <span>&amp; </span>
+                    <span class="brand-cool">Cocktail Lounge</span>
+                </span>
+            </div>
+
+            <!-- Checkbox hack for mobile toggle — no JS! -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-hidden="true" />
+            <label for="nav-toggle" class="header__toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="header__nav" id="primaryNav" role="navigation" aria-label="Primary navigation">
+                <a href="#vibe">The Vibe</a>
+                <a href="#menu">Menu</a>
+                <a href="#specials">Specials</a>
+                <a href="#visit">Plan Your Visit</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================
+    SECTION 2: HERO — Dramatic Gradient Overlay
+    ============================================================ -->
+    <section class="hero" id="vibe" aria-labelledby="heroTitle">
+        <div class="hero__content">
+            <div class="hero__badge">
+                <i class="fas fa-star" aria-hidden="true"></i>
+                Since 2024
+            </div>
+
+            <h1 class="hero__title" id="heroTitle">
+                <strong>Stop thinking,</strong>start doing! <strong>LETS DRINK!</strong>
+            </h1>
+
+            <p class="hero__subtitle">
+                Billout Bar &amp; Cocktail Lounge is a destination for those who seek
+                exceptional libations, warm hospitality, and a space where every
+                evening tells a story.
+            </p>
+
+            <div class="hero__actions">
+                <a href="#menu" class="btn btn--primary">
+                    <i class="fas fa-wine-glass-alt" aria-hidden="true"></i>
+                    Explore the Menu
+                </a>
+                <a href="#visit" class="btn btn--secondary">
+                    <i class="fas fa-map-pin" aria-hidden="true"></i>
+                    Visit Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    SECTION 3: MENU — Accordion + Categorized Swipeable Cards
+    ============================================================ -->
+    <section class="menu" id="menu" aria-labelledby="menuTitle">
+        <div class="container">
+            <div class="menu__header">
+                <span class="section-label">Sip &amp; Savor</span>
+                <h2 class="section-title" id="menuTitle">
+                    Our <strong>Menu</strong>
+                </h2>
+                <p class="section-subtitle mx-auto">
+                    Tap a category, then click "View" to see swipeable cards.
+                </p>
+            </div>
+
+            <!-- ===== MAIN ACCORDION TABS ===== -->
+            <div class="menu-accordion">
+
+                <!-- Radio Buttons (hidden) -->
+                <input type="radio" name="menu-tab" id="tab-beverages" class="menu-radio" checked />
+                <input type="radio" name="menu-tab" id="tab-restaurants" class="menu-radio" />
+
+                <!-- Tab Headers -->
+                <div class="menu-tabs">
+                    <label for="tab-beverages" class="menu-tab-label">
+                        <i class="fas fa-wine-bottle" aria-hidden="true"></i>
+                        Alcoholic Beverages
+                    </label>
+                    <label for="tab-restaurants" class="menu-tab-label">
+                        <i class="fas fa-utensils" aria-hidden="true"></i>
+                        Restaurants
+                    </label>
+                </div>
+
+                <!-- Tab Panels -->
+                <div class="menu-panels">
+
+                    <!-- ─── ALCOHOLIC BEVERAGES PANEL ─── -->
+                    <div class="menu-panel" id="panel-beverages">
+                        <div class="category-accordion">
+
+                            <!-- CATEGORY 1: Beers & RTD -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-beers" class="category-checkbox" />
+                                <label for="cat-beers" class="category-header">
+                                    <span class="cat-name">🍺 Beers &amp; RTD</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">San Mig Light</div><div class="menu-card__desc">Refreshing light beer</div><div class="menu-card__price">₱96.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">San Mig Apple</div><div class="menu-card__desc">Apple flavored beer</div><div class="menu-card__price">₱95.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Red Horse</div><div class="menu-card__desc">Strong full-flavored beer</div><div class="menu-card__price">₱95.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Pale Pilsen</div><div class="menu-card__desc">Classic pilsen beer</div><div class="menu-card__price">₱95.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Smirnoff Mule</div><div class="menu-card__desc">Mule flavored malt beverage</div><div class="menu-card__price">₱120.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">All Day Beer Bucket</div><div class="menu-card__desc">Bucket of ice-cold beers</div><div class="menu-card__price">₱535.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Padis Strong Beer (Glass)</div><div class="menu-card__desc">Strong beer in a glass</div><div class="menu-card__price">₱83.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Padis Strong Beer (Mug)</div><div class="menu-card__desc">Strong beer in a mucho mug</div><div class="menu-card__price">₱245.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Padis Strong Beer (Tower)</div><div class="menu-card__desc">Strong beer in a tower</div><div class="menu-card__price">₱745.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 2: Softdrinks & Juices -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-softdrinks" class="category-checkbox" />
+                                <label for="cat-softdrinks" class="category-header">
+                                    <span class="cat-name">🥤 Softdrinks &amp; Juices</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Bottled Water</div><div class="menu-card__desc">Pure refreshing water</div><div class="menu-card__price">₱55.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Pineapple Juice</div><div class="menu-card__desc">Sweet pineapple juice</div><div class="menu-card__price">₱70.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Mango Juice</div><div class="menu-card__desc">Ripe mango juice</div><div class="menu-card__price">₱70.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Calamansi Juice</div><div class="menu-card__desc">Refreshing calamansi juice</div><div class="menu-card__price">₱70.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Orange Juice</div><div class="menu-card__desc">Fresh orange juice</div><div class="menu-card__price">₱70.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Iced Tea</div><div class="menu-card__desc">Classic iced tea</div><div class="menu-card__price">₱70.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Iced Tea Tower</div><div class="menu-card__desc">Shareable iced tea tower</div><div class="menu-card__price">₱299.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 3: Imported Liquors -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-liquors" class="category-checkbox" />
+                                <label for="cat-liquors" class="category-header">
+                                    <span class="cat-name">🥃 Imported Liquors</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Alfonso Light</div><div class="menu-card__desc">Light brandy</div><div class="menu-card__price">₱1,400.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Jose Cuervo</div><div class="menu-card__desc">Premium tequila</div><div class="menu-card__price">₱2,899.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Jack Daniels</div><div class="menu-card__desc">Tennessee whiskey</div><div class="menu-card__price">₱3,799.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chivas Regal</div><div class="menu-card__desc">Premium scotch whiskey</div><div class="menu-card__price">₱3,799.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Fundador</div><div class="menu-card__desc">Spanish brandy</div><div class="menu-card__price">₱1,799.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">JW Black</div><div class="menu-card__desc">Black label scotch</div><div class="menu-card__price">₱3,799.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Red Wine</div><div class="menu-card__desc">Smooth red wine</div><div class="menu-card__price">₱850.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Carlos I</div><div class="menu-card__desc">Premium brandy</div><div class="menu-card__price">₱2,800.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Jim Beam</div><div class="menu-card__desc">Bourbon whiskey</div><div class="menu-card__price">₱2,800.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 4: Cocktail Towers -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-cocktail" class="category-checkbox" />
+                                <label for="cat-cocktail" class="category-header">
+                                    <span class="cat-name">🍸 Cocktail Towers</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Zombie Tower</div><div class="menu-card__desc">Classic zombie cocktail tower</div><div class="menu-card__price">₱490.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Gotcha Aftershock</div><div class="menu-card__desc">Aftershock cocktail tower</div><div class="menu-card__price">₱490.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">XXX Tower</div><div class="menu-card__desc">XXX cocktail tower</div><div class="menu-card__price">₱775.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Prime Tower</div><div class="menu-card__desc">Prime cocktail tower</div><div class="menu-card__price">₱499.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Mindoro Sling</div><div class="menu-card__desc">Mindoro sling cocktail tower</div><div class="menu-card__price">₱490.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Double Trouble</div><div class="menu-card__desc">Double trouble cocktail tower</div><div class="menu-card__price">₱769.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Tornado Tower</div><div class="menu-card__desc">Tornado cocktail tower</div><div class="menu-card__price">₱720.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Rainbow Tower</div><div class="menu-card__desc">Rainbow cocktail tower</div><div class="menu-card__price">₱888.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Imperial Tower</div><div class="menu-card__desc">Imperial cocktail tower</div><div class="menu-card__price">₱499.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 5: Sisig & Sizzlers -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-sisig" class="category-checkbox" />
+                                <label for="cat-sisig" class="category-header">
+                                    <span class="cat-name">🔥 Sisig &amp; Sizzlers</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Original Sisig</div><div class="menu-card__desc">Classic crispy sisig</div><div class="menu-card__price">₱350.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Crispy Sisig</div><div class="menu-card__desc">Extra crispy sisig</div><div class="menu-card__price">₱373.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Hotdog</div><div class="menu-card__desc">Sizzling hotdog</div><div class="menu-card__price">₱198.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Tofu</div><div class="menu-card__desc">Sizzling tofu</div><div class="menu-card__price">₱198.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Squid</div><div class="menu-card__desc">Sizzling squid</div><div class="menu-card__price">₱339.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chicken Sisig</div><div class="menu-card__desc">Chicken sisig</div><div class="menu-card__price">₱345.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Tuna Sisig</div><div class="menu-card__desc">Tuna sisig</div><div class="menu-card__price">₱305.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                        </div><!-- /category-accordion -->
+                    </div><!-- /panel-beverages -->
+
+                    <!-- ─── RESTAURANTS PANEL ─── -->
+                    <div class="menu-panel" id="panel-restaurants">
+                        <div class="category-accordion">
+
+                            <!-- CATEGORY 1: Starters -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-starters" class="category-checkbox" />
+                                <label for="cat-starters" class="category-header">
+                                    <span class="cat-name">🍽️ Starters</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Calamares</div><div class="menu-card__desc">Crispy fried squid rings</div><div class="menu-card__price">₱250.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chicken Skin</div><div class="menu-card__desc">Crispy fried chicken skin</div><div class="menu-card__price">₱230.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Siomai</div><div class="menu-card__desc">Steamed pork dumplings</div><div class="menu-card__price">₱90.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Salad</div><div class="menu-card__desc">Fresh garden salad</div><div class="menu-card__price">₱180.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Street Food Platter</div><div class="menu-card__desc">Assorted street food</div><div class="menu-card__price">₱250.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 2: Solo Meals -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-solo" class="category-checkbox" />
+                                <label for="cat-solo" class="category-header">
+                                    <span class="cat-name">🍲 Solo Meals <span class="cat-note">(with rice &amp; drink)</span></span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Chicken Cordon</div><div class="menu-card__desc">Chicken cordon bleu</div><div class="menu-card__price">₱320.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Kare kare</div><div class="menu-card__desc">Oxtail stew with vegetables</div><div class="menu-card__price">₱395.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Fish and Chips</div><div class="menu-card__desc">Fried fish with fries</div><div class="menu-card__price">₱310.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Ribeye Steak</div><div class="menu-card__desc">Juicy ribeye steak</div><div class="menu-card__price">₱390.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Beef Salpicao</div><div class="menu-card__desc">Beef salpicao</div><div class="menu-card__price">₱275.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chicken BBQ</div><div class="menu-card__desc">Grilled chicken barbecue</div><div class="menu-card__price">₱275.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chicken Tonkatsu</div><div class="menu-card__desc">Breaded chicken cutlet</div><div class="menu-card__price">₱285.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Salmon</div><div class="menu-card__desc">Grilled salmon</div><div class="menu-card__price">₱330.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 3: Ala Carte -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-alacarte" class="category-checkbox" />
+                                <label for="cat-alacarte" class="category-header">
+                                    <span class="cat-name">🍖 Ala Carte</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Adobong Manok</div><div class="menu-card__desc">Chicken adobo</div><div class="menu-card__price">₱295.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Bicol Express</div><div class="menu-card__desc">Spicy pork with coconut milk</div><div class="menu-card__price">₱295.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Bulalo</div><div class="menu-card__desc">Beef shank soup</div><div class="menu-card__price">₱650.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Crispy Pata</div><div class="menu-card__desc">Deep-fried pork knuckle</div><div class="menu-card__price">₱950.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chopseouy</div><div class="menu-card__desc">Mixed vegetable stir-fry</div><div class="menu-card__price">₱290.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Fried Chicken</div><div class="menu-card__desc">Crispy fried chicken</div><div class="menu-card__price">₱300.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Bangus</div><div class="menu-card__desc">Sizzling milkfish</div><div class="menu-card__price">₱295.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Sisig</div><div class="menu-card__desc">Sizzling pork sisig</div><div class="menu-card__price">₱270.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sinigang na Salmon</div><div class="menu-card__desc">Salmon sinigang soup</div><div class="menu-card__price">₱320.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Gambas</div><div class="menu-card__desc">Sizzling garlic shrimp</div><div class="menu-card__price">₱320.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chicharon Bulaklak</div><div class="menu-card__desc">Crispy pork intestines</div><div class="menu-card__price">₱240.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">T-Bone Steak</div><div class="menu-card__desc">Local T-bone steak (200g)</div><div class="menu-card__price">₱450.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Pancit Bam-e</div><div class="menu-card__desc">Stir-fried noodles</div><div class="menu-card__price">₱290.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 4: Chicken Wings -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-wings" class="category-checkbox" />
+                                <label for="cat-wings" class="category-header">
+                                    <span class="cat-name">🍗 Chicken Wings <span class="cat-note">(with rice &amp; drink)</span></span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Buffalo Wings</div><div class="menu-card__desc">Spicy buffalo wings</div><div class="menu-card__price">₱360.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Honey Butter Wings</div><div class="menu-card__desc">Sweet honey butter wings</div><div class="menu-card__price">₱360.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Honey Glazed Wings</div><div class="menu-card__desc">Honey glazed wings</div><div class="menu-card__price">₱360.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Soy Garlic Wings</div><div class="menu-card__desc">Soy garlic wings</div><div class="menu-card__price">₱360.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Teriyaki Wings</div><div class="menu-card__desc">Teriyaki wings</div><div class="menu-card__price">₱360.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 5: Sizzling Menu -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-sizzling" class="category-checkbox" />
+                                <label for="cat-sizzling" class="category-header">
+                                    <span class="cat-name">🔥 Sizzling Menu <span class="cat-note">(with rice only)</span></span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Calamares</div><div class="menu-card__desc">Sizzling squid rings</div><div class="menu-card__price">₱210.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Burger Steak</div><div class="menu-card__desc">Sizzling burger steak</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Bulaklak</div><div class="menu-card__desc">Sizzling pork bulaklak</div><div class="menu-card__price">₱150.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Fried Chicken</div><div class="menu-card__desc">Sizzling fried chicken</div><div class="menu-card__price">₱150.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Gambas</div><div class="menu-card__desc">Sizzling garlic shrimp</div><div class="menu-card__price">₱210.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Sisig</div><div class="menu-card__desc">Sizzling pork sisig</div><div class="menu-card__price">₱180.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Sizzling Pork Chop</div><div class="menu-card__desc">Sizzling pork chop</div><div class="menu-card__price">₱150.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 6: Budget Meals -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-budget" class="category-checkbox" />
+                                <label for="cat-budget" class="category-header">
+                                    <span class="cat-name">💰 Budget Meals <span class="cat-note">(with rice &amp; drink)</span></span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Lumpia</div><div class="menu-card__desc">Spring rolls</div><div class="menu-card__price">₱99.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Fried Chicken</div><div class="menu-card__desc">Fried chicken</div><div class="menu-card__price">₱110.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Pork BBQ</div><div class="menu-card__desc">Pork barbecue</div><div class="menu-card__price">₱99.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Pork Chop</div><div class="menu-card__desc">Pork chop</div><div class="menu-card__price">₱110.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Humba</div><div class="menu-card__desc">Braised pork</div><div class="menu-card__price">₱99.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 7: Special Burger -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-burger" class="category-checkbox" />
+                                <label for="cat-burger" class="category-header">
+                                    <span class="cat-name">🍔 Special Burger <span class="cat-note">(with fries &amp; drink)</span></span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Special Burger</div><div class="menu-card__desc">Burger with fries and drink</div><div class="menu-card__price">₱180.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 8: Snacks -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-snacks" class="category-checkbox" />
+                                <label for="cat-snacks" class="category-header">
+                                    <span class="cat-name">🍕 Snacks Menu</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Hungarian Pizza</div><div class="menu-card__desc">Homemade with beef hungarian sausage</div><div class="menu-card__price">₱320.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Carbonara</div><div class="menu-card__desc">Penne with tuna &amp; mushroom</div><div class="menu-card__price">₱299.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Spaghetti</div><div class="menu-card__desc">Spaghetti with tomato sauce</div><div class="menu-card__price">₱299.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 9: Halo Halo -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-halohalo" class="category-checkbox" />
+                                <label for="cat-halohalo" class="category-header">
+                                    <span class="cat-name">🍧 Halo Halo Series</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Special Ube Halo-halo</div><div class="menu-card__desc">Classic halo-halo with ube</div><div class="menu-card__price">₱130.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Corn Mango Halo-halo</div><div class="menu-card__desc">Halo-halo with corn &amp; mango</div><div class="menu-card__price">₱130.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 10: Shakes -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-shakes" class="category-checkbox" />
+                                <label for="cat-shakes" class="category-header">
+                                    <span class="cat-name">🥤 Shakes</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Fresh Avocado</div><div class="menu-card__desc">Creamy avocado shake</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Fresh Mango</div><div class="menu-card__desc">Sweet mango shake</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Blueberry</div><div class="menu-card__desc">Blueberry shake</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Oreo</div><div class="menu-card__desc">Oreo cookie shake</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Chocolate</div><div class="menu-card__desc">Rich chocolate shake</div><div class="menu-card__price">₱160.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Strawberry</div><div class="menu-card__desc">Strawberry shake</div><div class="menu-card__price">₱160.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                            <!-- CATEGORY 11: Bingsu -->
+                            <div class="category-item">
+                                <input type="checkbox" id="cat-bingsu" class="category-checkbox" />
+                                <label for="cat-bingsu" class="category-header">
+                                    <span class="cat-name">🍧 Korean Bingsu</span>
+                                    <span class="cat-view"><i class="fas fa-chevron-down"></i> View</span>
+                                </label>
+                                <div class="category-items">
+                                    <div class="menu-scroll">
+                                        <div class="menu-card"><div class="menu-card__name">Mango Bingsu</div><div class="menu-card__desc">Mango flavored bingsu</div><div class="menu-card__price">₱120.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Mango Graham Bingsu</div><div class="menu-card__desc">Mango graham bingsu</div><div class="menu-card__price">₱120.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Strawberry Graham Bingsu</div><div class="menu-card__desc">Strawberry graham bingsu</div><div class="menu-card__price">₱120.00</div></div>
+                                        <div class="menu-card"><div class="menu-card__name">Oreo Bingsu</div><div class="menu-card__desc">Oreo bingsu</div><div class="menu-card__price">₱120.00</div></div>
+                                    </div>
+                                    <div class="scroll-hint"><span><i class="fas fa-chevron-left"></i> swipe <i class="fas fa-chevron-right"></i></span></div>
+                                </div>
+                            </div>
+
+                        </div><!-- /category-accordion -->
+                    </div><!-- /panel-restaurants -->
+
+                </div><!-- /menu-panels -->
+            </div><!-- /menu-accordion -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+    SECTION 4: SPECIALS — Two Promo Cards
+    ============================================================ -->
+    <section class="specials" id="specials" aria-labelledby="specialsTitle">
+        <div class="container">
+            <div class="specials__header">
+                <span class="section-label">Promos &amp; Specials</span>
+                <h2 class="section-title" id="specialsTitle">
+                    Current <strong>Offers</strong>
+                </h2>
+                <p class="section-subtitle mx-auto">
+                    Don't miss out on these exciting deals!
+                </p>
+            </div>
+
+            <div class="specials__grid">
+
+                <!-- ─── CARD 1: Anniversary Special ─── -->
+                <div class="specials__card">
+
+                    <!-- IMAGE -->
+                    <div class="specials__image">
+                        <img 
+                            src="annivpromo.jpg" 
+                            alt="Anniversary Celebration" 
+                            loading="lazy" 
+                        />
+                    </div>
+
+                    <!-- CONTENT -->
+                    <div class="specials__content">
+                        <div class="specials__badge">
+                            <i class="fas fa-gem" aria-hidden="true"></i>
+                            ANNIVERSARY SPECIAL
+                        </div>
+
+                        <h3 class="specials__title">
+                            Celebrate with us — <strong>20% off</strong> all signature cocktails
+                        </h3>
+
+                        <p class="specials__desc">
+                            Join us throughout June as we toast to one year of craft, culture,
+                            and community. Mention the anniversary toast at the bar.
+                            <br /><br />
+                            📅 June 10–14, 2026<br />
+                            ⏰ 10AM – 8PM ONLY
+                        </p>
+
+                        <a href="#visit" class="specials__cta">
+                            <span>Plan your visit</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- ─── CARD 2: UNLI WINGS Daily Special ─── -->
+                <div class="specials__card specials__card--reverse">
+
+                    <!-- IMAGE -->
+                    <div class="specials__image">
+                        <img 
+                            src="unliwings.jpg" 
+                            alt="Unlimited Chicken Wings" 
+                            loading="lazy" 
+                        />
+                    </div>
+
+                    <!-- CONTENT -->
+                    <div class="specials__content">
+                        <div class="specials__badge">
+                            <i class="fas fa-fire" aria-hidden="true"></i>
+                            DAILY SPECIAL!
+                        </div>
+
+                        <h3 class="specials__title">
+                            𝗨𝗡𝗟𝗜 𝗪𝗜𝗡𝗚𝗦? <strong>𝗬𝗘𝗦, 𝗔𝗩𝗔𝗜𝗟𝗔𝗕𝗟𝗘 𝗗𝗔𝗜𝗟𝗬!</strong> 🍗🔥
+                        </h3>
+
+                        <p class="specials__desc">
+                            Craving for unlimited goodness? We got you! 😍
+                            <br /><br />
+                            Enjoy our <strong>𝗨𝗡𝗟𝗜𝗠𝗜𝗧𝗘𝗗 Chicken Wings, Fries, Rice &amp; Iced Tea</strong> 
+                            for only <strong>₱𝟮𝟯𝟬 𝗽𝗲𝗿 𝗵𝗲𝗮𝗱</strong> — 
+                            available <strong>𝗗𝗔𝗜𝗟𝗬</strong> from <strong>𝟭𝟬:𝟬𝟬 𝗔𝗠 𝘁𝗼 𝟴:𝟬𝟬 𝗣𝗠!</strong>
+                            <br /><br />
+                            Choose your flavor: <strong>Original · Honey Butter · Teriyaki · Buffalo</strong> 🤤
+                            <br />
+                            Plus, enjoy <strong>𝟭 𝗙𝗥𝗘𝗘 𝗕𝗜𝗡𝗚𝗦𝗨</strong> to sweeten the feast! 🍓🍧
+                            <br /><br />
+                            Tag your unli food buddy and satisfy your cravings at 
+                            <strong>𝗕𝗶𝗹𝗹𝗼𝘂𝘁 𝗥𝗲𝘀𝘁𝗮𝘂𝗿𝗮𝗻𝘁</strong> today! ❤️
+                        </p>
+
+                        <a href="#visit" class="specials__cta">
+                            <span>Plan your visit</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div><!-- /specials__grid -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+    SECTION 5: TESTIMONIALS — Balanced Star Reviews (5⭐, 4⭐, 3⭐, 2⭐, 1⭐)
+    ============================================================ -->
+    <section class="testimonials" id="reviews" aria-labelledby="testimonialsTitle">
+        <div class="container">
+            <div class="testimonials__header">
+                <span class="section-label">What Our Guests Say</span>
+                <h2 class="section-title" id="testimonialsTitle">
+                    Real <strong>Reviews</strong>
+                </h2>
+                <p class="section-subtitle mx-auto">
+                    Real feedback from real guests who've visited Billout.
+                </p>
+            </div>
+
+            <div class="testimonials__grid">
+
+                <!-- ─── REVIEW 1: 5 Stars ─── -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "Best crispy chicken!!!"
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food">🍽️ Food: 5</span>
+                        <span class="rating-tag service">🛎️ Service: 5</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: 5</span>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐⭐⭐⭐⭐ Google Review</span>
+                    </div>
+                </div>
+
+                <!-- ─── REVIEW 2: 5 Stars ─── -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "Nice place to hangout. Nice music. Good food and good service."
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food">🍽️ Food: 5</span>
+                        <span class="rating-tag service">🛎️ Service: 5</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: 5</span>
+                    </div>
+                    <div class="testimonial-details">
+                        <span class="detail-tag">💰 ₱1,800–2,000</span>
+                        <span class="detail-tag">🅿️ Free parking lot</span>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐⭐⭐⭐⭐ Google Review</span>
+                    </div>
+                </div>
+
+                <!-- ─── REVIEW 3: 4 Stars ─── -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "Great night out here. Good vibes and friendly staff."
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food">🍽️ Food: 4</span>
+                        <span class="rating-tag service">🛎️ Service: 4</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: 5</span>
+                    </div>
+                    <div class="testimonial-details">
+                        <span class="detail-tag">💰 ₱200–400</span>
+                        <span class="detail-tag">🅿️ Free parking lot</span>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐⭐⭐⭐ Google Review</span>
+                    </div>
+                </div>
+
+                <!-- ─── REVIEW 4: 3 Stars ─── -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "Food was decent but the service could be faster during peak hours."
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food">🍽️ Food: 3</span>
+                        <span class="rating-tag service">🛎️ Service: 3</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: 4</span>
+                    </div>
+                    <div class="testimonial-details">
+                        <span class="detail-tag">💰 ₱800–1,200</span>
+                        <span class="detail-tag">⏱️ 15-20 min wait</span>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐⭐⭐ Google Review</span>
+                    </div>
+                </div>
+
+                <!-- ─── REVIEW 5: 2 Stars ─── -->
+                <div class="testimonial-card testimonial-card--mixed">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "Nice ambiance but the food was just okay. Not what I expected."
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food" style="border-color: rgba(255, 36, 0, 0.15); color: var(--color-vibrant-scarlet);">🍽️ Food: 2</span>
+                        <span class="rating-tag service">🛎️ Service: 3</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: 4</span>
+                    </div>
+                    <div class="testimonial-details">
+                        <span class="detail-tag">💰 ₱500–800</span>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐⭐ Google Review</span>
+                    </div>
+                </div>
+
+                <!-- ─── REVIEW 6: 1 Star (With Response) ─── -->
+                <div class="testimonial-card testimonial-card--new">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.2);"></i>
+                    </div>
+                    <div class="testimonial-badge-new">
+                        <span class="new-badge">🆕 NEW</span>
+                        <span class="review-date">6 days ago</span>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                        "It would be better if they held a seminar for their staff because they are doing a bad job in billing."
+                    </blockquote>
+                    <div class="testimonial-ratings">
+                        <span class="rating-tag food">🍽️ Food: —</span>
+                        <span class="rating-tag service" style="border-color: rgba(255, 36, 0, 0.15); color: var(--color-vibrant-scarlet);">🛎️ Service: ⚠️</span>
+                        <span class="rating-tag atmosphere">🎵 Atmosphere: —</span>
+                    </div>
+                    <!-- Response -->
+                    <div class="testimonial-response">
+                        <div class="response-header">
+                            <span class="response-icon">💬</span>
+                            <span class="response-label">Management Response</span>
+                        </div>
+                        <p class="response-text">
+                            "Thank you for your honest feedback. We take all comments seriously and are actively reviewing our billing procedures and staff training. We appreciate you bringing this to our attention and hope to serve you better in the future."
+                        </p>
+                    </div>
+                    <div class="testimonial-meta">
+                        <span class="reviewer">⭐ Google Review</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Google Rating Summary -->
+            <div class="google-rating-summary">
+                <div class="rating-badge">
+                    <i class="fab fa-google" style="color: #4285F4;"></i>
+                    <span class="rating-score">3.9</span>
+                    <div class="rating-stars-small">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.3);"></i>
+                        <i class="fas fa-star" style="color: rgba(255, 191, 0, 0.3);"></i>
+                    </div>
+                    <span class="rating-count">12 reviews</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ============================================================
+    SECTION 6: PLAN YOUR VISIT — with Map Trigger + Social Media
+    ============================================================ -->
+    <section class="visit" id="visit" aria-labelledby="visitTitle">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label">Visit</span>
+                <h2 class="section-title" id="visitTitle">
+                    Plan your <strong>evening</strong>
+                </h2>
+                <p class="section-subtitle mx-auto">
+                    We're here to welcome you. Come as you are, leave with a story.
+                </p>
+            </div>
+
+            <div class="visit__grid">
+                <!-- Hours -->
+                <div class="visit__card">
+                    <div class="visit__card-icon" aria-hidden="true">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="visit__card-title">Hours</div>
+                    <div class="visit__card-detail">
+                        <p>Billout Restaurant</p>
+                        Mon–Friday: 9am – 8pm<br />
+                        Fri–Sat: 10:30am – 7:00pm<br />
+                        <p>Billout Bar</p>
+                        Every Day: 9pm to 2am
+                    </div>
+                </div>
+
+                <!-- Location — with map trigger -->
+                <div class="visit__card">
+                    <div class="visit__card-icon" aria-hidden="true">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="visit__card-title">Location</div>
+                    <div class="visit__card-detail">
+                      JTP Realty Building, Purok Venus, Telaje, Tandag City, Tandag, Philippines, 8300<br />
+                        <br />
+                        <a href="#map-modal" class="map-trigger">
+                            <i class="fas fa-map" aria-hidden="true"></i> View on map
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Reservations -->
+                <div class="visit__card">
+                    <div class="visit__card-icon" aria-hidden="true">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="visit__card-title">Reservations</div>
+                    <div class="visit__card-detail">
+                        <a href="tel:0985 327 0754">(0985) 327-0754</a><br />
+                        <a href="mailto:hello@billout.com">hello@billout.com</a>
+                    </div>
+                </div>
+
+                <!-- ─── NEW: Follow Us on Facebook ─── -->
+                <div class="visit__card">
+                    <div class="visit__card-icon" aria-hidden="true">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="visit__card-title">Follow Us</div>
+                    <div class="visit__card-detail">
+                        <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100092570617258">
+                            @BilloutBar
+                        </a>
+                        <br />
+                        <span style="font-size: 0.7rem; opacity: 0.5;">Stay updated on events &amp; promos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    MAP MODAL — Hidden until triggered via :target (pure CSS)
+    ============================================================ -->
+    <div id="map-modal" class="modal">
+        <div class="modal-content">
+            <!-- Close button -->
+            <a href="#" class="modal-close" aria-label="Close map">&times;</a>
+
+            <!-- Google Maps Embed -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7924.092322299708!2d126.191097!3d9.0715191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3302376c108f3161%3A0x3a783c5647ac3835!2sBillOut!5e0!3m2!1sen!2sph!4v1234567890" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                title="Billout Bar location map">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__copy">
+                    &copy; 2026 Billout Bar &amp; Cocktail Lounge. All rights reserved.
+                </div>
+
+                <div class="footer__socials">
+                    <a target="_blank" href="https://www.facebook.com/profile.php?id=100092570617258" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+
+                <div class="footer__legal">
+                    <a href="#">Privacy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
